@@ -1,5 +1,8 @@
 # Psicofarmacología
 
+**Autora:** Bárbara Buch Vicente  
+**Institución:** USAL
+
 Esta sección recoge el índice de contenidos y la organización docente de la asignatura de Psicofarmacología.
 
 ## Bloques y temas

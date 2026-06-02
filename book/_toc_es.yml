@@ -1,9 +1,8 @@
 format: jb-book
-root: es/intro
+root: es/08_psicofarmacologia/intro
 parts:
 - caption: Psicofarmacología
   chapters:
-  - file: es/08_psicofarmacologia/intro
   - file: es/08_psicofarmacologia/bloque_01_introduccion
     sections:
     - file: es/08_psicofarmacologia/tema_01
@@ -25,13 +24,28 @@ parts:
   - file: es/08_psicofarmacologia/bloque_06_tratamientos_combinados
     sections:
     - file: es/08_psicofarmacologia/tema_09
+- caption: Contenido oculto temporalmente
+  chapters:
+  - file: es/intro
+    options:
+      hidden: true
 - caption: Tutorial
   chapters:
   - file: es/01_tutorial/01_que_es_un_teachbook
+    options:
+      hidden: true
   - file: es/01_tutorial/02_flujo_trabajo
+    options:
+      hidden: true
   - file: es/01_tutorial/03_edicion_con_ia
+    options:
+      hidden: true
   - file: es/01_tutorial/04_mi_primer_libro_en_5_minutos
+    options:
+      hidden: true
   - file: es/01_tutorial/05_filosofia_algo_como_codigo
+    options:
+      hidden: true
 - caption: Ejemplos por Grado
   chapters:
   - file: es/02_grados/grado_fisica/intro
@@ -42,6 +56,8 @@ parts:
     - file: es/02_grados/grado_fisica/diagramas_kroki
     - file: es/02_grados/grado_fisica/ley_ohm_ajuste
     - file: es/02_grados/grado_fisica/oscilador_armonico
+    options:
+      hidden: true
   - file: es/02_grados/grado_matematicas/intro
     sections:
     - file: es/02_grados/grado_matematicas/ejemplo_matematicas
@@ -49,23 +65,31 @@ parts:
     - file: es/02_grados/grado_matematicas/metodo_newton
     - file: es/02_grados/grado_matematicas/transformaciones_lineales
     - file: es/02_grados/grado_matematicas/distancias_unitarias
+    options:
+      hidden: true
   - file: es/02_grados/grado_estadistica/intro
     sections:
     - file: es/02_grados/grado_estadistica/ejemplo_estadistica
     - file: es/02_grados/grado_estadistica/regresion_lineal
     - file: es/02_grados/grado_estadistica/monte_carlo_pi
     - file: es/02_grados/grado_estadistica/preguntas_estadistica
+    options:
+      hidden: true
   - file: es/02_grados/grado_informatica/intro
     sections:
     - file: es/02_grados/grado_informatica/diagrama_er_mermaid
     - file: es/02_grados/grado_informatica/uml_clases_mermaid
     - file: es/02_grados/grado_informatica/diagramas_kroki
     - file: es/02_grados/grado_informatica/complejidad_algoritmica
+    options:
+      hidden: true
   - file: es/02_grados/grado_geologia/intro
     sections:
     - file: es/02_grados/grado_geologia/perfil_topografico
     - file: es/02_grados/grado_geologia/columna_estratigrafica
     - file: es/02_grados/grado_geologia/ciclo_rocas_mermaid
+    options:
+      hidden: true
   - file: es/02_grados/grado_ingenieria_quimica/intro
     sections:
     - file: es/02_grados/grado_ingenieria_quimica/diagrama_flujo
@@ -73,6 +97,8 @@ parts:
     - file: es/02_grados/grado_ingenieria_quimica/recirculacion_fsolve
     - file: es/02_grados/grado_ingenieria_quimica/gradiente_concentracion
     - file: es/02_grados/grado_ingenieria_quimica/grafica_moody
+    options:
+      hidden: true
   - file: es/02_grados/grado_quimica/intro
     sections:
     - file: es/02_grados/grado_quimica/curva_ph_tampon
@@ -80,6 +106,8 @@ parts:
     - file: es/02_grados/grado_quimica/tabla_periodica_interactiva
     - file: es/02_grados/grado_quimica/espectro_ir_interactivo
     - file: es/02_grados/grado_quimica/ecuacion_nernst
+    options:
+      hidden: true
 - caption: Ejemplos transversales
   chapters:
   - file: es/03_ejemplos_transversales/intro
@@ -90,25 +118,57 @@ parts:
     - file: es/03_ejemplos_transversales/educacion_rubrica_secuencia
     - file: es/03_ejemplos_transversales/medicina_datos_simulados
     - file: es/03_ejemplos_transversales/ingenieria_quimica_balance
+    options:
+      hidden: true
 - caption: Ejemplos de otros libros
   chapters:
   - file: es/04_ejemplos_otros_libros/intro
+    options:
+      hidden: true
 - caption: Contenidos Básicos
   chapters:
   - file: es/05_contenidos_basicos/intro
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/myst_markdown
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/figuras
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/ecuaciones
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/citas_bibliografia
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/referencias_cruzadas
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/tablas
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/admonitions_dropdowns
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/tabs_cards
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/codigo
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/videos
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/audio
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/mermaid
+    options:
+      hidden: true
   - file: es/05_contenidos_basicos/compatibilidad_html_pdf
+    options:
+      hidden: true
 - caption: Interactividad y Evaluación
   chapters:
   - file: es/06_interactividad/intro
@@ -121,15 +181,27 @@ parts:
     - file: es/06_interactividad/ejercicios_con_solucion
     - file: es/06_interactividad/html_interactivo
     - file: es/06_interactividad/h5p_opcional
+    options:
+      hidden: true
 - caption: Publicación Web
   chapters:
   - file: es/07_publicacion_web/intro
     sections:
     - file: es/07_publicacion_web/github_pages
     - file: es/07_publicacion_web/servidor_propio
+    options:
+      hidden: true
 - caption: Información
   chapters:
   - file: es/90_acerca_de
+    options:
+      hidden: true
   - file: es/91_licencias
+    options:
+      hidden: true
   - file: es/92_como_citar
+    options:
+      hidden: true
   - file: es/93_bibliografia
+    options:
+      hidden: true
